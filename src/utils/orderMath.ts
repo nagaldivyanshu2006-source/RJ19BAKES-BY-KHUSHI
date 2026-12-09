@@ -6,7 +6,6 @@ export interface BagItem {
   name: string;
   image: string;
   weight: WeightOption;
-  dietary: 'Eggless' | 'Classic';
   inscription: string;
   unitPriceInr: number;
   quantity: number;
@@ -67,24 +66,22 @@ export function calculateUnitPrice(
 export function buildBagItemKey(
   productId: string,
   weight: WeightOption,
-  dietary: 'Eggless' | 'Classic',
   inscription: string
 ): string {
   const cleanNote = inscription.trim().toLowerCase();
-  return `${productId}__${weight}__${dietary}__${cleanNote}`;
+  return `${productId}__${weight}__${cleanNote}`;
 }
 
 export function addItemToBag(
   bag: BagItem[],
   product: BakeryProduct,
   weight: WeightOption,
-  dietary: 'Eggless' | 'Classic',
   inscription: string,
   quantity: number
 ): BagItem[] {
   const safeQty = Math.max(1, Math.floor(quantity));
   const cleanInscription = inscription.trim();
-  const key = buildBagItemKey(product.id, weight, dietary, cleanInscription);
+  const key = buildBagItemKey(product.id, weight, cleanInscription);
   const unitPriceInr = calculateUnitPrice(product.basePriceInr, weight, product.defaultWeight);
 
   const existing = bag.find((item) => item.key === key);
@@ -102,7 +99,6 @@ export function addItemToBag(
       name: product.name,
       image: product.image,
       weight,
-      dietary,
       inscription: cleanInscription,
       unitPriceInr,
       quantity: safeQty,

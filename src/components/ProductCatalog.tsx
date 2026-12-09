@@ -161,7 +161,7 @@ export function ProductCatalog({
           </div>
         )}
 
-        {/* 3D Numbered Editorial Product Grid echoing bar-topas gallery */}
+        {/* 3D Numbered Editorial Product Grid */}
         {filtered.length === 0 ? (
           <div className="mt-10 rounded-2xl border-2 border-[#B21236]/20 border-b-[6px] bg-[#EFEFE3] p-10 text-center shadow-lg">
             <p className="font-title text-2xl font-black uppercase text-[#B21236]">

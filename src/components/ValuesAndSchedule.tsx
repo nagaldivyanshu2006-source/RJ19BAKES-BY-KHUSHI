@@ -1,6 +1,8 @@
-import { ArrowUpRight, Instagram, MapPin, Phone, ShoppingBag } from 'lucide-react';
+import { ArrowUpRight, ExternalLink, Instagram, Mail, MapPin, Phone, ShoppingBag } from 'lucide-react';
 import { useState } from 'react';
+import { BUSINESS_INFO } from '../data/businessInfo';
 import { BRAND_VALUES } from '../data/story';
+import { KitchenLocationMap } from './KitchenLocationMap';
 import { WaveDivider } from './WaveDivider';
 
 interface ClassInterestSubmission {
@@ -88,7 +90,7 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
             ))}
           </div>
 
-          {/* 1 · 2 · 3 Ordering Flow matching bar-topas numbered circles */}
+          {/* 1 · 2 · 3 Ordering Flow */}
           <div className="mt-12 flex flex-wrap items-center justify-center gap-8 border-y-2 border-[#B21236]/15 py-8">
             {[
               { n: '1', text: 'Pick your cake & size' },
@@ -114,7 +116,7 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
             <div className="flex flex-col items-center lg:col-span-5">
               <figure className="w-full max-w-[380px] sm:-rotate-2 rounded-2xl border-4 border-white bg-white p-3 pb-6 shadow-[0_18px_36px_rgba(96,21,13,0.16)] transition-transform duration-200 hover:rotate-0">
                 <img
-                  src="/assets/aistudio/download__1__33133623.jpg"
+                  src="./images/download__1__33133623.jpg"
                   alt="Fresh Mix Fruit Cake handcrafted by Khushi at RJ19 Bakes"
                   referrerPolicy="no-referrer"
                   className="aspect-[4/3] w-full rounded-xl object-cover"
@@ -239,7 +241,7 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
 
       <WaveDivider topColor="#EDEAE0" bottomColor="#FEB914" />
 
-      {/* Section 8: Saffron Yellow Schedule Section matching bar-topas "Horaires" */}
+      {/* Section 8: Saffron Yellow Schedule Section */}
       <section className="relative overflow-hidden bg-[#FEB914] px-4 py-16 text-[#B21236] sm:px-8 lg:py-24">
         <div className="mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
@@ -283,7 +285,7 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
             </p>
           </div>
 
-          {/* Crimson celebration emblem circle matching bar-topas right circle */}
+          {/* Crimson celebration emblem circle */}
           <div className="flex justify-center lg:col-span-5">
             <div className="relative flex h-72 w-72 flex-col items-center justify-center rounded-full border-b-[8px] border-[#60150D] bg-[#B21236] p-8 text-center text-[#EFEFE3] ring-4 ring-[#FEB914]/70 shadow-[0_24px_48px_rgba(96,21,13,0.28)] transition-transform duration-300 hover:scale-[1.03] sm:h-80 sm:w-80">
               <svg viewBox="0 0 120 120" className="h-32 w-32" aria-hidden="true">
@@ -301,7 +303,7 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                 100% HOME BAKED
               </p>
               <p className="mt-1 text-xs font-semibold text-[#FEB914]">
-                Eggless Options · Custom Inscriptions
+                100% Pure Veg · Custom Inscriptions
               </p>
             </div>
           </div>
@@ -310,17 +312,17 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
 
       <WaveDivider topColor="#FEB914" bottomColor="#2C9FA2" />
 
-      {/* Section 9: Teal Big Logo Showcase & Direct Contact matching bar-topas Visit section */}
+      {/* Section 9: Teal Big Logo Showcase & Direct Contact */}
       <section
         id="contact"
-        className="bg-[#2C9FA2] px-4 py-16 text-[#EFEFE3] sm:px-8 lg:py-24"
+        className="scroll-mt-20 bg-[#2C9FA2] px-4 py-16 text-[#EFEFE3] sm:px-8 lg:py-24"
       >
         <div className="mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-12 lg:grid-cols-12">
           {/* Left: BIG circular crest logo */}
           <div className="flex justify-center lg:col-span-5">
             <div className="rounded-full border-b-[8px] border-[#C98807] bg-[#EFEFE3] p-3 shadow-[0_28px_64px_rgba(0,0,0,0.34)] ring-4 ring-[#FEB914] transition-transform duration-300 hover:scale-[1.03]">
               <img
-                src="/assets/aistudio/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
+                src="./images/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
                 alt="RJ19 Bakes official crest logo: Baked by Khushi, 6376660957, @rj19_bakes"
                 referrerPolicy="no-referrer"
                 className="h-64 w-64 rounded-full object-cover sm:h-72 sm:w-72"
@@ -344,27 +346,58 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
                   <span>WhatsApp &amp; Direct Call</span>
                 </p>
                 <a
-                  href="tel:6376660957"
+                  href={`tel:${BUSINESS_INFO.phone}`}
                   className="mt-2 block font-cond text-3xl font-extrabold text-[#60150D] hover:text-[#B21236] tabular-nums"
                 >
-                  6376660957
+                  {BUSINESS_INFO.phone}
                 </a>
                 <p className="mt-1 text-xs font-semibold text-[#60150D]/75">
-                  Message or call to confirm custom designs &amp; flavors
+                  Message or call to confirm custom designs &amp; flavors · {BUSINESS_INFO.instagram}
                 </p>
               </div>
 
               <div className="rounded-2xl bg-[#EFEFE3] p-5 text-[#60150D] shadow-md">
                 <p className="inline-flex items-center gap-1.5 font-title text-xs font-extrabold uppercase tracking-[0.08em] text-[#B21236]">
-                  <Instagram className="h-4 w-4 text-[#F03812]" aria-hidden="true" />
-                  <span>Instagram Kitchen Diary</span>
+                  <Mail className="h-4 w-4 text-[#F03812]" aria-hidden="true" />
+                  <span>Email &amp; Instagram</span>
                 </p>
-                <p className="mt-2 font-cond text-3xl font-extrabold text-[#60150D]">
-                  @rj19_bakes
+                <a
+                  href={`mailto:${BUSINESS_INFO.email}`}
+                  className="mt-2 block break-all font-cond text-2xl font-extrabold text-[#60150D] hover:text-[#B21236] sm:text-3xl"
+                >
+                  {BUSINESS_INFO.email}
+                </a>
+                <p className="mt-1 inline-flex items-center gap-1.5 text-xs font-semibold text-[#60150D]/75">
+                  <Instagram className="h-3.5 w-3.5 text-[#F03812]" aria-hidden="true" />
+                  <span>{BUSINESS_INFO.instagram} · Daily fresh bakes &amp; updates</span>
                 </p>
-                <p className="mt-1 text-xs font-semibold text-[#60150D]/75">
-                  Daily fresh bakes, festive specials &amp; story updates
-                </p>
+              </div>
+
+              <div className="rounded-2xl bg-[#EFEFE3] p-5 text-[#60150D] shadow-md sm:col-span-2">
+                <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+                  <div>
+                    <p className="inline-flex items-center gap-1.5 font-title text-xs font-extrabold uppercase tracking-[0.08em] text-[#B21236]">
+                      <MapPin className="h-4 w-4 text-[#F03812]" aria-hidden="true" />
+                      <span>Home Kitchen Address</span>
+                    </p>
+                    <p className="mt-1.5 font-title text-lg font-black text-[#60150D] sm:text-xl">
+                      {BUSINESS_INFO.addressLine1}, {BUSINESS_INFO.addressLine2}
+                    </p>
+                    <p className="mt-0.5 text-xs font-semibold text-[#60150D]/75">
+                      Home Pickup &amp; Local Delivery across Surat (Free over ₹1,200)
+                    </p>
+                  </div>
+
+                  <a
+                    href={BUSINESS_INFO.googleMapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[40px] shrink-0 items-center justify-center gap-1.5 rounded-full border-2 border-[#B21236] bg-white px-4 py-2 font-title text-xs font-black uppercase tracking-[0.06em] text-[#B21236] transition-colors hover:bg-[#B21236] hover:text-[#EFEFE3]"
+                  >
+                    <span>Directions on Google Maps</span>
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                </div>
               </div>
             </div>
 
@@ -381,9 +414,16 @@ export function ValuesAndSchedule({ onOpenBag }: ValuesAndScheduleProps) {
 
               <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#EFEFE3]">
                 <MapPin className="h-4 w-4 text-[#FEB914]" aria-hidden="true" />
-                Home Pickup &amp; Local Delivery (Free over ₹1,200)
+                Palanpur, Surat (395009) · Home Pickup &amp; Local Delivery
               </span>
             </div>
+          </div>
+        </div>
+
+        {/* Interactive Google Map Embed for Home Kitchen Location */}
+        <div className="mx-auto mt-12 max-w-[1320px]">
+          <div className="rounded-3xl border-2 border-[#EFEFE3]/40 bg-[#EFEFE3]/10 p-3 backdrop-blur-xs sm:p-4">
+            <KitchenLocationMap />
           </div>
         </div>
       </section>

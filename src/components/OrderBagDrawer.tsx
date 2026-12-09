@@ -1,5 +1,6 @@
 import { CheckCircle2, Minus, Plus, Trash2, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { BUSINESS_INFO } from '../data/businessInfo';
 import {
   BagItem,
   ConfirmedOrder,
@@ -157,7 +158,7 @@ export function OrderBagDrawer({
                           {item.name} × {item.quantity}
                         </p>
                         <p className="text-xs font-medium text-[#60150D]/75">
-                          {item.weight} · {item.dietary}
+                          {item.weight}
                           {item.inscription ? ` · "${item.inscription}"` : ''}
                         </p>
                       </div>
@@ -241,7 +242,7 @@ export function OrderBagDrawer({
                         </button>
                       </div>
                       <p className="mt-0.5 text-xs font-semibold text-[#60150D]/75">
-                        {item.weight} · {item.dietary}
+                        {item.weight}
                       </p>
                       {item.inscription && (
                         <p className="mt-0.5 truncate text-xs font-bold text-[#F03812]">
@@ -317,7 +318,9 @@ export function OrderBagDrawer({
                     })}
                   </div>
                   <p className="mt-1.5 text-[11px] font-semibold text-[#60150D]/75">
-                    Free local delivery on orders ₹1,200 and above (₹80 below ₹1,200).
+                    {customer.fulfillment === 'Home Pickup'
+                      ? `Pickup address: ${BUSINESS_INFO.fullAddress}`
+                      : 'Free local delivery on orders ₹1,200 and above (₹80 below ₹1,200).'}
                   </p>
                 </div>
 

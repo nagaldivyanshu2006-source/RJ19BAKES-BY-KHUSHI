@@ -22,7 +22,7 @@ export function Footer({ onOpenBag }: FooterProps) {
   return (
     <footer className="overflow-hidden bg-[#B21236] px-4 pb-8 pt-10 text-[#EFEFE3] sm:px-8">
       <div className="mx-auto max-w-[1320px]">
-        {/* Cream top callout card matching bar-topas BAR-TOPAZE.CH card */}
+        {/* Cream top callout card */}
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <button
             type="button"
@@ -47,7 +47,7 @@ export function Footer({ onOpenBag }: FooterProps) {
           </p>
         </div>
 
-        {/* Playful subtitle + Giant full-width cream exclamation matching ¡VAAAAMOS! */}
+        {/* Playful subtitle + Giant full-width cream exclamation */}
         <div className="mt-14 text-center">
           <p className="font-title text-xs font-extrabold uppercase tracking-[0.14em] text-[#FEB914] sm:text-sm">
             100% Pure Veg · Eggless · A Taste Worth Remembering!
@@ -74,7 +74,7 @@ export function Footer({ onOpenBag }: FooterProps) {
           <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
             <div className="flex items-center gap-3.5">
               <img
-                src="/assets/aistudio/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
+                src="./images/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
                 alt="RJ19 Bakes crest logo"
                 referrerPolicy="no-referrer"
                 className="h-16 w-16 shrink-0 rounded-full object-cover ring-2 ring-[#FEB914]"
@@ -108,6 +108,9 @@ export function Footer({ onOpenBag }: FooterProps) {
               <a href="#contact" className="hover:text-[#FEB914]">
                 Contact
               </a>
+              <a href="mailto:rj19bakes@gmail.com" className="lowercase hover:text-[#FEB914]">
+                rj19bakes@gmail.com
+              </a>
               <span>@rj19_bakes</span>
               <span className="tabular-nums">WhatsApp: 6376660957</span>
               <span className="text-[#EFEFE3]/75">
@@ -116,9 +119,19 @@ export function Footer({ onOpenBag }: FooterProps) {
             </div>
           </div>
 
-          <p className="mt-5 font-title text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#FEB914]">
-            PSST... CLICK THE HANGING CAKES AROUND THE LOGO ABOVE TO ORDER.
-          </p>
+          <div className="mt-5 flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+            <p className="font-title text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#FEB914]">
+              PSST... CLICK THE HANGING CAKES AROUND THE LOGO ABOVE TO ORDER.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=B201+Globcon+Splendora+Palanpur+Surat+395009"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs font-semibold text-[#EFEFE3]/90 hover:text-[#FEB914] underline underline-offset-4"
+            >
+              B201 Globcon Splendora, Palanpur, Surat - 395009
+            </a>
+          </div>
         </div>
       </div>
     </footer>

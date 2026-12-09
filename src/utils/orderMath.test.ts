@@ -46,12 +46,12 @@ test('filterProducts filters by category (including JustBake Premium, Bento & Co
 
 test('addItemToBag merges identical customizations and separates distinct inscriptions', () => {
   const gulab = BAKERY_PRODUCTS.find((p) => p.id === 'gulab-jamun-cake')!;
-  let bag = addItemToBag([], gulab, '1 kg', 'Eggless', 'Happy Anniversary', 1);
-  bag = addItemToBag(bag, gulab, '1 kg', 'Eggless', 'happy anniversary', 2);
+  let bag = addItemToBag([], gulab, '1 kg', 'Happy Anniversary', 1);
+  bag = addItemToBag(bag, gulab, '1 kg', 'happy anniversary', 2);
   assert.equal(bag.length, 1);
   assert.equal(bag[0].quantity, 3);
 
-  bag = addItemToBag(bag, gulab, '0.5 kg', 'Eggless', '', 1);
+  bag = addItemToBag(bag, gulab, '0.5 kg', '', 1);
   assert.equal(bag.length, 2);
 
   bag = updateBagItemQuantity(bag, bag[1].key, -1);
@@ -60,7 +60,7 @@ test('addItemToBag merges identical customizations and separates distinct inscri
 
 test('calculateBagTotals applies free delivery over 1200 and pickup at 0', () => {
   const bento = BAKERY_PRODUCTS.find((p) => p.id === 'pastel-floral-bento')!;
-  const smallBag = addItemToBag([], bento, '250g Bento', 'Eggless', 'Love U', 1);
+  const smallBag = addItemToBag([], bento, '250g Bento', 'Love U', 1);
   const deliveryTotals = calculateBagTotals(smallBag, 'Local Delivery');
   assert.equal(deliveryTotals.subtotalInr, 390);
   assert.equal(deliveryTotals.deliveryFeeInr, 80);

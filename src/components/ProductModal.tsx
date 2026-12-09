@@ -9,7 +9,6 @@ interface ProductModalProps {
   onAddToBag: (
     product: BakeryProduct,
     weight: WeightOption,
-    dietary: 'Eggless' | 'Classic',
     inscription: string,
     quantity: number
   ) => void;
@@ -17,14 +16,12 @@ interface ProductModalProps {
 
 export function ProductModal({ product, onClose, onAddToBag }: ProductModalProps) {
   const [selectedWeight, setSelectedWeight] = useState<WeightOption>('0.5 kg');
-  const [dietary, setDietary] = useState<'Eggless' | 'Classic'>('Eggless');
   const [inscription, setInscription] = useState('');
   const [quantity, setQuantity] = useState(1);
 
   useEffect(() => {
     if (product) {
       setSelectedWeight(product.defaultWeight);
-      setDietary(product.isEgglessDefault ? 'Eggless' : 'Classic');
       setInscription('');
       setQuantity(1);
     }
@@ -50,7 +47,7 @@ export function ProductModal({ product, onClose, onAddToBag }: ProductModalProps
 
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();
-    onAddToBag(product, selectedWeight, dietary, inscription, quantity);
+    onAddToBag(product, selectedWeight, inscription, quantity);
     onClose();
   };
 
@@ -152,30 +149,6 @@ export function ProductModal({ product, onClose, onAddToBag }: ProductModalProps
                 </div>
               </div>
 
-              <div className="mt-4">
-                <span className="block font-title text-xs font-extrabold uppercase tracking-wide text-[#60150D]">
-                  Recipe Preference
-                </span>
-                <div className="mt-2 flex gap-2">
-                  {(['Eggless', 'Classic'] as const).map((option) => {
-                    const active = dietary === option;
-                    return (
-                      <button
-                        key={option}
-                        type="button"
-                        onClick={() => setDietary(option)}
-                        className={`min-h-[40px] rounded-full border-2 px-4 py-1.5 font-title text-xs font-extrabold uppercase transition-colors whitespace-nowrap shrink-0 ${
-                          active
-                            ? 'border-[#B21236] bg-[#B21236] text-[#EFEFE3]'
-                            : 'border-[#B21236]/25 bg-white text-[#60150D] hover:border-[#B21236]'
-                        }`}
-                      >
-                        {option}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
 
               {allowsInscription && (
                 <div className="mt-4">

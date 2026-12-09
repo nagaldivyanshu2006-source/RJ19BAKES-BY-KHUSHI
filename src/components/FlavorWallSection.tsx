@@ -20,7 +20,7 @@ export function FlavorWallSection({ products, onSelectProduct }: FlavorWallSecti
     <>
       <WaveDivider topColor="#EDEAE0" bottomColor="#B21236" />
 
-      {/* Crimson Flavor Wall echoing bar-topas "SEIZE NOMS, UN SEUL CONSEIL" */}
+      {/* Crimson Flavor Wall */}
       <section className="overflow-hidden bg-[#B21236] px-4 py-16 text-[#EFEFE3] sm:px-8 lg:py-24">
         <div className="mx-auto max-w-[1320px] text-center">
           <p className="font-title text-xs font-extrabold uppercase tracking-[0.16em] text-[#FEB914] sm:text-sm">

@@ -67,19 +67,19 @@ export function CustomerReviewsSection() {
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border-2 border-[#B21236]/20 bg-[#FEB914] px-3.5 py-1 text-xs font-black uppercase tracking-wider text-[#60150D] shadow-sm">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Real Customer Feedback · Jodhpur Celebrations</span>
+              <span>Real Customer Feedback · Surat Celebrations</span>
             </div>
 
             <h2 className="mt-4 font-title text-3xl font-black uppercase tracking-tight text-[#B21236] sm:text-5xl">
               Dil Se Reviews
             </h2>
             <p className="mt-2 max-w-2xl text-base font-medium leading-relaxed text-[#60150D]/85 sm:text-lg">
-              Read authentic feedback in Hinglish from families across Jodhpur who trusted
+              Read authentic feedback in Hinglish from families across Surat who trusted
               RJ19 Bakes for first birthdays, milestone anniversaries, festival hampers, and daily tea-time cookies.
             </p>
           </div>
 
-          {/* Quick Metrics Bar Topas style */}
+          {/* Quick Metrics Bar */}
           <div className="flex flex-wrap items-center gap-3">
             <div className="flex items-center gap-2 rounded-2xl border-2 border-[#B21236]/20 bg-[#EDEAE0] px-4 py-2.5 shadow-sm">
               <div className="flex items-center text-[#FEB914]">
@@ -340,7 +340,7 @@ export function CustomerReviewsSection() {
               </h3>
               <p className="mt-2 max-w-2xl text-sm font-medium leading-relaxed text-[#60150D]/85">
                 Share any Pinterest photo, theme, or flavor craving with Khushi. Every cake is 100% pure veg,
-                freshly baked after order, and delivered carefully anywhere in Jodhpur.
+                freshly baked after order, and delivered carefully anywhere in Surat.
               </p>
             </div>
 

@@ -212,7 +212,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                 className="group relative -rotate-3 overflow-hidden rounded-2xl border-4 border-white border-b-[8px] border-r-[6px] border-b-[#D5CCBA] border-r-[#E3DCCD] bg-white text-left shadow-[0_20px_40px_rgba(96,21,13,0.22)] transition-transform duration-200 hover:rotate-0 hover:-translate-y-1 hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B21236]"
               >
                 <img
-                  src="/src/assets/images/justbake_rocher_cake_1796728901936.jpg"
+                  src="./images/justbake_rocher_cake_1796728901936.jpg"
                   alt="Ferrero Rocher Cake crafted by RJ19 Bakes"
                   referrerPolicy="no-referrer"
                   className="aspect-[4/3] w-full object-cover"
@@ -230,7 +230,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                 className="group relative rotate-2 overflow-hidden rounded-2xl border-4 border-white border-b-[8px] border-r-[6px] border-b-[#D5CCBA] border-r-[#E3DCCD] bg-white text-left shadow-[0_20px_40px_rgba(96,21,13,0.22)] transition-transform duration-200 hover:rotate-0 hover:-translate-y-1 hover:scale-[1.02] sm:mt-8 lg:ml-12 lg:mt-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B21236]"
               >
                 <img
-                  src="/src/assets/images/bento_pastel_cake_1796728902360.jpg"
+                  src="./images/bento_pastel_cake_1796728902360.jpg"
                   alt="Pastel Floral Bento Cake from RJ19 Bakes"
                   referrerPolicy="no-referrer"
                   className="aspect-[4/3] w-full object-cover"
@@ -331,7 +331,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
 
       <WaveDivider topColor="#EDEAE0" bottomColor="#2C9FA2" />
 
-      {/* Teal Interactive 3D Cake Studio echoing bar-topas "Un pincho, c'est simple" */}
+      {/* Teal Interactive 3D Cake Studio */}
       <section
         id="craft"
         className="scroll-mt-20 relative overflow-hidden bg-[#2C9FA2] px-4 py-16 text-[#EFEFE3] sm:px-8 lg:py-24"
@@ -493,7 +493,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
               </div>
             </div>
 
-            {/* Interactive 3D Perspective Stage matching bar-topas board */}
+            {/* Interactive 3D Perspective Stage */}
             <div
               data-cursor="tilt"
               className="relative flex flex-col items-center justify-center lg:col-span-7"
@@ -775,7 +775,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                     </g>
                   )}
 
-                  {/* Curved 3D sticker title echoing "LE SUISSE" from bar-topas */}
+                  {/* Curved 3D sticker title */}
                   <text
                     x="412"
                     y="328"
@@ -798,7 +798,7 @@ export function DefinitionAndCraft({ onSelectCakeById }: DefinitionAndCraftProps
                 </svg>
               </div>
 
-              {/* Progress bar matching bar-topas teal bottom bar */}
+              {/* Progress bar */}
               <div className="mt-2 h-2 w-full max-w-[540px] overflow-hidden rounded-full bg-white/25 shadow-inner">
                 <div
                   className="h-full bg-[#FEB914] transition-all duration-200"

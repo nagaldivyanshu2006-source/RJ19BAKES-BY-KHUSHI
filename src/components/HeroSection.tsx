@@ -145,7 +145,7 @@ export function HeroSection({
       />
 
       <div className="relative mx-auto max-w-[1360px] px-4 pb-10 pt-3 sm:px-8 lg:pb-14 lg:pt-6">
-        {/* Centered Kicker matching bar-topas.ch */}
+        {/* Centered Kicker */}
         <p className="text-center font-title text-[11px] font-extrabold uppercase tracking-[0.18em] text-[#EFEFE3] sm:text-sm">
           EGGLESS · HOMEMADE ·{' '}
           <span className="text-[#FEB914]">BAKED BY KHUSHI</span> · PURE VEG
@@ -251,7 +251,7 @@ export function HeroSection({
                 {/* 3D Embossed Bezel + Deep Drop Shadow */}
                 <div className="relative z-10 rounded-full border-b-[8px] border-[#C68904] bg-gradient-to-br from-[#FFFDF7] via-[#EFEFE3] to-[#DFD5C2] p-2 shadow-[0_30px_68px_rgba(45,6,4,0.6),0_12px_24px_rgba(0,0,0,0.28)] ring-4 ring-[#FEB914] sm:p-2.5">
                   <img
-                    src="/assets/aistudio/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
+                    src="./images/WhatsApp_Image_2026-12-07_at_11.59.14_AM_53e6f24c.jpeg"
                     alt="RJ19 Bakes official crest logo: Baked by Khushi, Eggless, Homemade, Pure Veg, 6376660957, @rj19_bakes, A Taste Worth Remembering"
                     referrerPolicy="no-referrer"
                     className="h-[174px] w-[174px] rounded-full object-cover shadow-inner sm:h-[258px] sm:w-[258px] lg:h-[282px] lg:w-[282px]"
@@ -358,7 +358,7 @@ export function HeroSection({
           </div>
         </div>
 
-        {/* Bottom hero split info strip echoing bar-topas hero corners */}
+        {/* Bottom hero split info strip */}
         <div className="mt-8 flex flex-col justify-between gap-4 border-t border-[#EFEFE3]/25 pt-4 sm:flex-row sm:items-end">
           <div className="font-title text-xs font-extrabold uppercase tracking-[0.06em] text-[#EFEFE3] sm:text-sm">
             FROM A LITTLE HOME KITCHEN
@@ -385,7 +385,7 @@ export function HeroSection({
         </div>
       </div>
 
-      {/* Double Angled Marquee Ribbon echoing bar-topas.ch Gold + Cream diagonal strips */}
+      {/* Double Angled Marquee Ribbon */}
       <div className="relative overflow-hidden py-6">
         {/* Band 1: Saffron Gold angled strip with bold Crimson typography */}
         <div className="-mx-6 -rotate-[1.6deg] border-y-4 border-[#60150D]/20 bg-[#FEB914] py-2.5 shadow-[0_8px_20px_rgba(60,10,6,0.28)]">
